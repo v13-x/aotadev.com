@@ -13,10 +13,11 @@
 </head>
 
 <body>
-    <div class="site-wrapper">
-        <img class="design" src="static/images/eepy.gif">
-
+    <div class="site-wrapper" >
         <div class="main-container">
+            <video id="lilguy" playsinline preload="auto" aria-hidden="true">
+                <source src="static/lilguy.webm" type="video/webm">
+            </video>
             <div class="main">
                 <div class="tab-container" id="tab_container">
                     <div class="tab-list">
@@ -54,9 +55,9 @@
                                     <a href="https://ko-fi.com/vixoat" class="icon-button bg-orange-hover">
                                         <img class="icon" src="static/images/icons/icon_kofi.svg" alt="Kofi">
                                     </a>
-                                    <!-- <a href="#about" class="icon-button bg-blue-hover">
+                                    <a href="https://discord.gg/yjdc5xnEVc" class="icon-button bg-blue-hover">
                                         <img class="icon" src="static/images/icons/icon_discord.svg" alt="Discord">
-                                    </a> -->
+                                    </a>
                                 </div>
                             </div>
                             <img class="big-portrait" src="static/images/portraits/pngtuber-flipped.gif">
@@ -87,15 +88,13 @@
                             </div>
                         </div>
 
-                        <div class="vertical-block"></div>
-
-                        <!-- <div class="vertical-block">
+                        <div class="vertical-block" id="discord_block">
                             <div class="info-block">
                                 <h2 class="info-head blue-text">Discord Community</h2>
                                 <p class="info-body">I have a community server where I send stream schedules and new upload announcements. Feel free to join us to get notified of any new content and to become part of our awesome community!</p>
                             </div>
-                            <a class="text-button bg-blue-hover">Join the Community</a>
-                        </div> -->
+                            <a href="https://discord.gg/yjdc5xnEVc" class="text-button bg-blue-hover">Join the Community</a>
+                        </div>
 
                         <div class="bottom-container">
                             <a href="#credits" class="sub-tab">Tools and Credits &gt;</a>
@@ -118,7 +117,7 @@
                                             <img class="small-icon" src="static/images/icons/icon_carrd.svg" alt="Carrd">
                                         </a>
                                     </h3>
-                                    <p class="info-body">Drew all PNGTuber avatars including the default avatar and maid outfit.</p>
+                                    <p class="info-body">Drew all current PNGTubers like the default avatar and maid outfit.</p>
                                 </div>
                             </div>
                             <!-- Virtdot -->
@@ -130,7 +129,7 @@
                                             <img class="small-icon" src="static/images/icons/icon_kofi.svg" alt="Kofi">
                                         </a>
                                     </h3>
-                                    <p class="info-body">Drew all Twitch and Discord emotes.</p>
+                                    <p class="info-body">Drew thumbnails for YouTube videos.</p>
                                 </div>
                             </div>
                             <!-- Random -->
@@ -154,8 +153,8 @@
                                 </div>
                             </div>
 
+                            <h3>SFX and Other Music</h3>
                             <div class="vertical-block gap-1rem">
-                                <h3>SFX and Other Music</h3>
                                 <div class="credits-roll aligned-middle">
                                     <div class="credits-row">
                                         <a href="https://chillhop.com/" class="credits-name highlight-hover">Chillhop Music</a>
@@ -166,7 +165,7 @@
                                         <p class="credits-title">Music and SFX</p>
                                     </div>
                                 </div>
-                                <p>all music used are human-made to my knowledge.</p>
+                                <p class="hidden-text">all music used are human-made to my knowledge.</p>
                             </div>
                         </div>
 
@@ -197,6 +196,10 @@
                                     <a href="https://www.paint.net/" class="credits-name highlight-hover">Paint.Net</a>
                                     <p class="credits-title">Photo Editing</p>
                                 </div>
+                                <div class="credits-row">
+                                    <a href="https://www.maxon.net/en/autograph" class="credits-name highlight-hover">Maxon Autograph</a>
+                                    <p class="credits-title">Motion Graphics (Emotes)</p>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -210,9 +213,9 @@
                             <h1>Want to Get In Contact?</h1>
                             <p>For inquiries, email me at <a href="mailto:inquiries@aotadev.com" class="highlight-hover">inquiries@aotadev.com</a>! You can also find me through the buttons below:</p>
                             <div class="button-container">
-                                <!-- <a href="#about" class="icon-button bg-blue-hover">
+                                <a href="https://discord.gg/yjdc5xnEVc" class="icon-button bg-blue-hover">
                                     <img class="icon" src="static/images/icons/icon_discord.svg" alt="Discord">
-                                </a> -->
+                                </a>
                                 <a href="https://bsky.app/profile/vixoat.me" class="icon-button bg-blue-hover">
                                     <img class="icon" src="static/images/icons/icon_bsky.svg" alt="Bluesky">
                                 </a>
@@ -238,4 +241,5 @@
     </div>
 
     <script src="scripts/navigation.js"></script>
+    <script src="scripts/lilguy.js"></script>
 </body>

@@ -16,6 +16,18 @@
     color: var(--blue-color);
 }
 
+#lilguy {
+    position: absolute;
+    width: 24rem;
+    height: 24rem;
+    top: -12rem;
+    left: 0;
+
+    background: none;
+    z-index: 2;
+    pointer-events: none;
+}
+
 /* About */
 
 #about_panel {

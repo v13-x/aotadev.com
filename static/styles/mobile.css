@@ -70,6 +70,10 @@
         flex-direction: column;
     }
 
+    #discord_block {
+        padding-bottom: 2rem;
+    }
+
     /* Contact */
 
     #contact_panel.small-panel {
