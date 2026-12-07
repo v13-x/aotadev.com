@@ -4,6 +4,7 @@ video.addEventListener("ended", () => {
 });
 
 async function PlayVideo() {
+    console.log('playing easter egg')
     try {
         video.currentTime = 0;
         await video.play();
@@ -12,9 +13,7 @@ async function PlayVideo() {
     }
 }
 
-minutes = 3 + (Math.random() * 4)
+minutes = 3 + (Math.random() * 2)
 time = Math.round(minutes * 60000)
-
-console.log(`easter egg plays in ${String(Math.round(minutes))} minutes.`)
 
 setTimeout(PlayVideo, time)
